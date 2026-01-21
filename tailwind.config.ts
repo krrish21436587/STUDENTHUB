@@ -1,4 +1,6 @@
 import type {Config} from 'tailwindcss';
+import animatePlugin from 'tailwindcss-animate';
+import plugin from 'tailwindcss/plugin';
 
 export default {
   darkMode: ['class'],
@@ -102,5 +104,15 @@ export default {
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [
+    animatePlugin,
+    plugin(function ({ addUtilities }) {
+      addUtilities({
+        '.mask-image-bottom': {
+          '-webkit-mask-image': 'linear-gradient(to bottom, black 50%, transparent 100%)',
+          'mask-image': 'linear-gradient(to bottom, black 50%, transparent 100%)',
+        },
+      })
+    }),
+  ],
 } satisfies Config;
