@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "community-memes",
+      "description": "Logo for memes community",
+      "imageUrl": "https://images.unsplash.com/photo-1733503478644-79654499526f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdW5ueSUyMGFic3RyYWN0fGVufDB8fHx8MTc2OTAxMjI4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny abstract"
+    },
+    {
+      "id": "community-compsci",
+      "description": "Logo for computer science community",
+      "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2ODg4Njc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "community-askcampus",
+      "description": "Logo for ask campus community",
+      "imageUrl": "https://images.unsplash.com/photo-1706518503834-fc7587c5c6dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxxdWVzdGlvbiUyMG1hcmt8ZW58MHx8fHwxNzY4OTg0NDcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "question mark"
+    },
+    {
+      "id": "community-art",
+      "description": "Logo for art community",
+      "imageUrl": "https://images.unsplash.com/photo-1516962080544-eac695c93791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYWludCUyMGJydXNofGVufDB8fHx8MTc2ODkxMjk5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paint brush"
+    },
+    {
+      "id": "community-sports",
+      "description": "Logo for sports community",
+      "imageUrl": "https://images.unsplash.com/photo-1602357280104-742c517a1d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYXNrZXRiYWxsJTIwY291cnR8ZW58MHx8fHwxNzY4OTI5ODM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball court"
+    },
+    {
+      "id": "post-exam-meme",
+      "description": "Meme about exams",
+      "imageUrl": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdW5ueSUyMGNhdHxlbnwwfHx8fDE3Njg5OTI3MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny cat"
+    },
+    {
+      "id": "post-painting",
+      "description": "A painting",
+      "imageUrl": "https://images.unsplash.com/photo-1531056416665-266c4099c928?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMHBhaW50aW5nfGVufDB8fHx8MTc2ODkyNDk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract painting"
+    },
+    {
+      "id": "post-code-compile",
+      "description": "Meme about code compiling",
+      "imageUrl": "https://images.unsplash.com/photo-1560317620-1ba88ae56e7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHByb2dyYW1tZXJ8ZW58MHx8fHwxNzY5MDEyMjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy programmer"
+    }
+  ]
 }
